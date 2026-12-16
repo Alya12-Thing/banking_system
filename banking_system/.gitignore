@@ -1,0 +1,5 @@
+backend/venv/
+backend/__pycache__/
+frontend_android/.gradle/
+frontend_android/build/
+frontend_android/app/build/
